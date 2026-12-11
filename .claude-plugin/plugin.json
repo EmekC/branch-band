@@ -1,0 +1,10 @@
+{
+  "name": "branch-band",
+  "version": "1.1.0",
+  "description": "Shows the session's git branch above the prompt (dirty dot, ahead/behind, project); click it for a commit graph.",
+  "author": { "name": "EmekC", "url": "https://github.com/EmekC" },
+  "homepage": "https://github.com/EmekC/claude-tree",
+  "repository": "https://github.com/EmekC/claude-tree",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}

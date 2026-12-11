@@ -1,0 +1,14 @@
+{
+  "name": "claude-tree",
+  "owner": { "name": "EmekC", "url": "https://github.com/EmekC" },
+  "metadata": { "description": "branch-band: a git branch chip and commit history panel for the Claude desktop app." },
+  "plugins": [
+    {
+      "name": "branch-band",
+      "source": "./",
+      "description": "Mod: shows the session's git branch above the prompt (dirty dot, ahead/behind, project); click it for a commit graph.",
+      "version": "1.1.0",
+      "category": "mod"
+    }
+  ]
+}
