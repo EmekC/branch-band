@@ -32,14 +32,14 @@ The older standalone terminal `claude` CLI is not supported: it cannot draw the 
 From a Claude Code session in the desktop app:
 
 ```
-/plugin marketplace add EmekC/claude-tree
-/plugin install branch-band@claude-tree
+/plugin marketplace add EmekC/branch-band
+/plugin install branch-band@branch-band
 ```
 
 Restart the app afterwards. On Claude Code 2.1.275 or later the install also works in one step:
 
 ```
-/plugin install branch-band --marketplace EmekC/claude-tree
+/plugin install branch-band --marketplace EmekC/branch-band
 ```
 
 ### Manual install
@@ -47,7 +47,7 @@ Restart the app afterwards. On Claude Code 2.1.275 or later the install also wor
 Clone this repo, point `CLAUDE_CODE_PLUGIN_DIRS` at the folder in `~/.claude/settings.json`, and restart the app:
 
 ```json
-{ "env": { "CLAUDE_CODE_PLUGIN_DIRS": "C:/Users/<you>/path/to/claude-tree" } }
+{ "env": { "CLAUDE_CODE_PLUGIN_DIRS": "C:/Users/<you>/path/to/branch-band" } }
 ```
 
 ## Development
